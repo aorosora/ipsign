@@ -123,7 +123,7 @@ abstract class AbstractParser
 
     private static function emptyStringToNull($string)
     {
-        $string = trim($string);
+        $string = trim((string) ($string ?? ''));
 
         return $string === '' ? null : $string;
     }
